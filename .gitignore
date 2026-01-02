@@ -1,0 +1,17 @@
+# Anchor / Solana
+.target/
+target/
+node_modules/
+
+# Keys
+*.json
+!.eslintrc.json
+!.prettierrc.json
+
+# OS
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
