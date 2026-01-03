@@ -35,7 +35,15 @@ pub fn handler(ctx: Context<CreateGame>, stake_amount: u64) -> Result<()> {
     game.host = ctx.accounts.host.key();
     game.joiner = None;
     game.winner = None;
-    game.board = [EMPTY; 64];
+
+    // Initialize board with pieces
+    let mut board = [EMPTY; 64];
+    // White pieces on row 0 (host)
+    board[4] = WHITE_SNORLAX;  // White Snorlax (king equivalent)
+    // Black pieces on row 7 (joiner)
+    board[60] = BLACK_SNORLAX; // Black Snorlax (king equivalent)
+    game.board = board;
+
     game.turn = game.host;
     game.status = GameStatus::WaitingForHostStake;
     game.stake_amount = stake_amount;

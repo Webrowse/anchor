@@ -66,6 +66,7 @@ describe("pokechess (lightweight)", () => {
         game: gamePda,
         vault: vaultPda,
         host: host.publicKey,
+        systemProgram: anchor.web3.SystemProgram.programId,
       })
       .rpc();
 
@@ -84,6 +85,7 @@ describe("pokechess (lightweight)", () => {
         game: gamePda,
         vault: vaultPda,
         joiner: joiner.publicKey,
+        systemProgram: anchor.web3.SystemProgram.programId,
       })
       .signers([joiner])
       .rpc();
@@ -93,9 +95,10 @@ describe("pokechess (lightweight)", () => {
     expect(game.joiner.toBase58()).to.equal(joiner.publicKey.toBase58());
   });
 
-  it("Host makes a move", async () => {
+  it("Host makes a move (Snorlax move ends game)", async () => {
+    // White Snorlax is at position 4, moving it triggers game finish
     await program.methods
-      .makeMove(0, 1)
+      .makeMove(4, 12)
       .accounts({
         game: gamePda,
         player: host.publicKey,
@@ -103,20 +106,13 @@ describe("pokechess (lightweight)", () => {
       .rpc();
 
     const game = await program.account.gameAccount.fetch(gamePda);
-    expect(game.turn.toBase58()).to.equal(joiner.publicKey.toBase58());
+    // Game is finished because Snorlax was moved
+    expect(game.status.finished).to.not.be.undefined;
+    expect(game.winner).to.not.be.null;
+    expect(game.winner!.toBase58()).to.equal(host.publicKey.toBase58());
   });
 
-  it("Finish game and claim reward", async () => {
-    // Directly simulate win by moving Snorlax
-    await program.methods
-      .makeMove(1, 2)
-      .accounts({
-        game: gamePda,
-        player: joiner.publicKey,
-      })
-      .signers([joiner])
-      .rpc();
-
+  it("Winner claims reward", async () => {
     const winnerBalanceBefore =
       await provider.connection.getBalance(host.publicKey);
 

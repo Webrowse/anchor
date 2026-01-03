@@ -1,0 +1,49 @@
+Streaming transaction logs mentioning DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX. Confirmed commitment
+Transaction executed in slot 4:
+  Signature: 5vcr4x8YdBHm1MCkNc4PvJGFcVjeD2hD69rkkfzJEk8RjV1YEF3seEUpdh7b8mqfe6wbCh2UmVnGBGyiQ3B3CCe8
+  Status: Ok
+  Log Messages:
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX invoke [1]
+    Program log: Instruction: CreateGame
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX consumed 14742 of 200000 compute units
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX success
+Transaction executed in slot 5:
+  Signature: tEXg53RUHzYscKvWjwwNZ2v6mP6Aht5sR6D39kBwbqiMAztteSeZxHwQYckiDJTNkkfjh7GTXi9qru1ag9JX8TZ
+  Status: Ok
+  Log Messages:
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX invoke [1]
+    Program log: Instruction: StakeHost
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX consumed 4430 of 200000 compute units
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX success
+Transaction executed in slot 6:
+  Signature: 1GPrSX4mdruLzuWJkVuY6yH8qfsF2taGt22h8pr5uoZCga6aAiiVuY2Ra1TN2DcWYs7sPoYKzo34tai8sxMSkwv
+  Status: Ok
+  Log Messages:
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX invoke [1]
+    Program log: Instruction: JoinAndStake
+    Program 11111111111111111111111111111111 invoke [2]
+    Program 11111111111111111111111111111111 success
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX consumed 4454 of 200000 compute units
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX success
+Transaction executed in slot 7:
+  Signature: 3vn8bUGQvj32wACeZ9wxJM7xg7972ArrCf9sbF78vF9gm9Y9xb7LQ4uGRzV1CZGWYM7eriVdxz1YWTncw99c6TVM
+  Status: Ok
+  Log Messages:
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX invoke [1]
+    Program log: Instruction: MakeMove
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX consumed 2306 of 200000 compute units
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX success
+Transaction executed in slot 8:
+  Signature: 36ZRYoWBrGhedGP5sJWfbDEpbsuzCkkoE92k954t1DY2cj114mLPNTXPBXHDpwaWkrrrCxhLUQRfLegLA8Krb6LX
+  Status: Ok
+  Log Messages:
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX invoke [1]
+    Program log: Instruction: ClaimReward
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX consumed 3072 of 200000 compute units
+    Program DcaD4iND6LM43uKAGNoFMnJxDtmUzZ8M3eZz36HAMfjX success
